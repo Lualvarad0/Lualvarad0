@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="SQL Server">
+  <title>SQL Server</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g fill="none" stroke="#CC2927" stroke-width="12">
+    <ellipse cx="128" cy="70" rx="64" ry="22" fill="#CC2927"/>
+    <path d="M64 70v100c0 12 28.7 22 64 22s64-10 64-22V70"/>
+    <path d="M64 120c0 12 28.7 22 64 22s64-10 64-22"/>
+  </g>
+  <text x="128" y="232" text-anchor="middle" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="36" font-weight="700" fill="#E2E8F0">SQL</text>
+</svg>
