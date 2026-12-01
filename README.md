@@ -55,7 +55,7 @@
 <tr>
 <td width="60%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Lualvarad0&repo=Unisono&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=f59e0b" width="100%"/>
+<img src="https://raw.githubusercontent.com/Lualvarad0/Lualvarad0/output/cards/pin-Unisono.svg" width="100%"/>
 
 </td>
 <td width="40%" valign="top" align="center">
@@ -81,7 +81,7 @@
 
 <img src="assets/covers/gestor-facturas.svg" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Lualvarad0&repo=Gestor-Facturas-sri&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=f59e0b" width="100%"/>
+<img src="https://raw.githubusercontent.com/Lualvarad0/Lualvarad0/output/cards/pin-Gestor-Facturas-sri.svg" width="100%"/>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=angular,dotnet,postgres&theme=dark" /></p>
 
@@ -96,7 +96,7 @@ Organiza gastos en Ecuador: importa facturas XML, verifica comprobantes con el S
 
 <img src="assets/covers/nudo-tributario.svg" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Lualvarad0&repo=Nudo-Gestion-Financiera-Tributaria&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=f59e0b" width="100%"/>
+<img src="https://raw.githubusercontent.com/Lualvarad0/Lualvarad0/output/cards/pin-Nudo-Gestion-Financiera-Tributaria.svg" width="100%"/>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=cs,dotnet&theme=dark" /></p>
 
@@ -111,7 +111,7 @@ La versión SaaS para negocios con RUC: comprobantes del SRI, deducciones y cont
 
 <img src="assets/covers/sistema-interna.svg" width="100%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Lualvarad0&repo=Sistema-Gestion-Interna&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=f59e0b" width="100%"/>
+<img src="https://raw.githubusercontent.com/Lualvarad0/Lualvarad0/output/cards/pin-Sistema-Gestion-Interna.svg" width="100%"/>
 
 <p align="center"><img src="https://skillicons.dev/icons?i=php,mysql&theme=dark" /></p>
 
@@ -165,7 +165,7 @@ PHP MVC en producción real: colegios, luminarias CNEL, trabajadores, roles y no
 <tr>
 <td width="55%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lualvarad0&show_icons=true&hide_border=true&bg_color=0f172a&title_color=38bdf8&text_color=e2e8f0&icon_color=f59e0b&count_private=true" width="100%"/>
+<img src="https://raw.githubusercontent.com/Lualvarad0/Lualvarad0/output/cards/stats.svg" width="100%"/>
 
 </td>
 <td width="45%" valign="top">
