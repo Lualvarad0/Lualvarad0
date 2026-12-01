@@ -1,4 +1,4 @@
-name: Snake
+name: Snake y tarjetas
 
 on:
   schedule:
@@ -15,6 +15,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Tarjetas de estadísticas y proyectos, generadas aquí mismo en lugar de
+      # depender de github-readme-stats.vercel.app (devuelve 503 con frecuencia).
+      - name: Generar tarjetas del perfil
+        run: node scripts/generate-cards.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+
       - uses: Platane/snk/svg-only@v3
         id: snake-gif
         with:
