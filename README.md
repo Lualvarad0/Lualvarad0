@@ -143,7 +143,7 @@ PHP MVC en producción real: colegios, luminarias CNEL, trabajadores, roles y no
 <br/>
 
 <sub><b>Bases de datos</b></sub><br/>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,mongodb&theme=dark" /> <code>SQL Server</code>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,mongodb&theme=dark" /> <img src="assets/icons/sqlserver.svg" height="48" alt="SQL Server" title="SQL Server" />
 
 <br/>
 
